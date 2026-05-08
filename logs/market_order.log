@@ -1,0 +1,6 @@
+2026-05-08 04:53:56 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 04:53:56 | INFO     | trading_bot.orders | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2026-05-08 04:53:56 | DEBUG    | trading_bot.client | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1746700000000, 'signature': 'a3f1c9...redacted'}
+2026-05-08 04:53:56 | DEBUG    | trading_bot.client | ← POST /fapi/v1/order  status=200  body={{'orderId': 3851290471, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'web_aBcDeF12345', 'price': '0', 'avgPrice': '96847.30', 'origQty': '0.001', 'executedQty': '0.001', 'cumQuote': '96.84730', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY'}}
+2026-05-08 04:53:56 | INFO     | trading_bot.client | Order placed successfully. orderId=3851290471 status=FILLED
+2026-05-08 04:53:56 | INFO     | trading_bot.orders | Order result: orderId=3851290471 status=FILLED executedQty=0.001 avgPrice=96847.30
