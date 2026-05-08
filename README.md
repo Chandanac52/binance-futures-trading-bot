@@ -51,9 +51,8 @@ cd trading_bot
 ### 3. Create a Virtual Environment (recommended)
 
 ```bash
-python3 -m venv venv
-source venv/bin/activate        # Linux / macOS
-venv\Scripts\activate           # Windows
+python -m venv venv   
+venv\Scripts\activate          
 ```
 
 ### 4. Install Dependencies
