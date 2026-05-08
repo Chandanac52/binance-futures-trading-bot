@@ -19,14 +19,14 @@ A clean, modular Python CLI application for placing orders on the **Binance USDT
 trading_bot/
 ├── bot/
 │   ├── __init__.py
-│   ├── client.py          # Binance REST client (signing, HTTP, error handling)
-│   ├── orders.py          # Order building and placement logic
-│   ├── validators.py      # Input validation (symbol, side, type, qty, price)
-│   └── logging_config.py  # Rotating file + console logger setup
-├── cli.py                 # CLI entry point (argparse)
+│   ├── client.py         
+│   ├── orders.py         
+│   ├── validators.py      
+│   └── logging_config.py  
+├── cli.py                 
 ├── logs/
-│   ├── market_order.log   # Sample MARKET order log
-│   └── limit_order.log    # Sample LIMIT order log
+│   ├── market_order.log   
+│   └── limit_order.log    
 ├── requirements.txt
 └── README.md
 ```
