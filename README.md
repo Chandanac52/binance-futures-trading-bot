@@ -82,27 +82,20 @@ python cli.py --api-key YOUR_KEY --api-secret YOUR_SECRET ...
 ### Place a MARKET order
 
 ```bash
-# BUY 0.001 BTC at market price
 python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
-
-# SELL 0.01 ETH at market price
 python cli.py --symbol ETHUSDT --side SELL --type MARKET --quantity 0.01
 ```
 
 ### Place a LIMIT order
 
 ```bash
-# Sell 0.001 BTC when price hits 98000
 python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 98000
-
-# Buy 0.01 ETH at a limit of 3200
 python cli.py --symbol ETHUSDT --side BUY --type LIMIT --quantity 0.01 --price 3200
 ```
 
 ### Place a STOP_MARKET order (bonus order type)
 
 ```bash
-# Stop-market BUY triggered at 105000
 python cli.py --symbol BTCUSDT --side BUY --type STOP_MARKET --quantity 0.001 --stop-price 105000
 ```
 
