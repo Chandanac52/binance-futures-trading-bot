@@ -11,7 +11,7 @@ A clean, modular Python CLI application for placing orders on the **Binance USDT
 - Layered architecture: CLI → orders → client
 - Zero external dependencies beyond `requests`
 
----
+
 
 ## Project Structure
 
@@ -31,7 +31,6 @@ trading_bot/
 └── README.md
 ```
 
----
 
 ## Setup
 
@@ -78,7 +77,6 @@ export BINANCE_API_SECRET="your_api_secret_here"
 python cli.py --api-key YOUR_KEY --api-secret YOUR_SECRET ...
 ```
 
----
 
 ## How to Run
 
@@ -115,8 +113,6 @@ python cli.py --symbol BTCUSDT --side BUY --type STOP_MARKET --quantity 0.001 --
 python cli.py --help
 ```
 
----
-
 ## Sample Output
 
 ```
@@ -140,11 +136,9 @@ python cli.py --help
   Executed Qty  : 0.001
   Avg Price     : 96847.30
 
-  ✅  Order placed successfully!
+  Order placed successfully!
 ────────────────────────────────────────────────────────────
 ```
-
----
 
 ## Logging
 
@@ -160,8 +154,6 @@ To view live logs:
 tail -f logs/trading_bot.log
 ```
 
----
-
 ## Error Handling
 
 | Scenario | Behaviour |
@@ -173,7 +165,6 @@ tail -f logs/trading_bot.log
 | Binance API rejection | Prints API error code + message, exits code 3 |
 | Network timeout / failure | Prints error, exits code 4 |
 
----
 
 ## Assumptions
 
@@ -182,7 +173,6 @@ tail -f logs/trading_bot.log
 - `timeInForce` defaults to `GTC` (Good Till Cancelled) for LIMIT orders.
 - No order management (cancel, query history) is included — this is a placement-only tool.
 
----
 
 ## Requirements
 
